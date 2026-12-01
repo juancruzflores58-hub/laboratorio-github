@@ -1,3 +1,9 @@
+
+## Conceptos aprendidos en la Clase 1
+* Diferencia entre Git (local) y GitHub (nube).
+* Creación de repositorios públicos e inicialización con README.
+* Realización de commits con mensajes descriptivos.
+* Consulta del historial de versiones y auditoría de cambios.
 Juan Cruz
 
 
