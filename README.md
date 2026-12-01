@@ -1,4 +1,4 @@
-
+Commit 2: Añadir lista de conceptos aprendidos
 ## Conceptos aprendidos en la Clase 1
 * Diferencia entre Git (local) y GitHub (nube).
 * Creación de repositorios públicos e inicialización con README.
