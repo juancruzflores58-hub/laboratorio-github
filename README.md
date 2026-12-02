@@ -1,4 +1,3 @@
-Commit 2: Añadir lista de conceptos aprendidos
 ## Conceptos aprendidos en la Clase 1
 * Diferencia entre Git (local) y GitHub (nube).
 * Creación de repositorios públicos e inicialización con README.
@@ -41,6 +40,9 @@ Repositorio: espacio donde se guardan los archivos de un proyecto.
 
 
 Commit: registro de un cambio realizado.
+
+
+Commit 2: Añadir lista de conceptos aprendidos
 
 
 Historial de versiones: permite consultar los cambios anteriores del proyecto.
